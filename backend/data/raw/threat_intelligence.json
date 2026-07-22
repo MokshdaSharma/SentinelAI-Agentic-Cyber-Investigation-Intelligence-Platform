@@ -1,0 +1,84 @@
+{
+    "mitre_tactics": [
+        {
+            "id": "TA0001",
+            "name": "Initial Access",
+            "description": "The adversary is trying to get into your network."
+        },
+        {
+            "id": "TA0002",
+            "name": "Execution",
+            "description": "The adversary is trying to run malicious code."
+        },
+        {
+            "id": "TA0006",
+            "name": "Credential Access",
+            "description": "The adversary is trying to steal account names and passwords."
+        }
+    ],
+    "mitre_techniques": [
+        {
+            "id": "T1566",
+            "name": "Phishing",
+            "tactic": "TA0001",
+            "description": "Adversaries may send phishing messages to gain access to victim systems."
+        },
+        {
+            "id": "T1059",
+            "name": "Command and Scripting Interpreter",
+            "tactic": "TA0002",
+            "description": "Adversaries may abuse command and script interpreters to execute commands, scripts, or binaries."
+        },
+        {
+            "id": "T1110",
+            "name": "Brute Force",
+            "tactic": "TA0006",
+            "description": "Adversaries may use brute force techniques to gain access to accounts when passwords are unknown."
+        }
+    ],
+    "cve_vulnerabilities": [
+        {
+            "id": "CVE-2021-44228",
+            "name": "Log4Shell",
+            "severity": "CRITICAL",
+            "description": "Apache Log4j2 JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints."
+        },
+        {
+            "id": "CVE-2023-23397",
+            "name": "Microsoft Outlook Elevation of Privilege Vulnerability",
+            "severity": "CRITICAL",
+            "description": "Microsoft Outlook Elevation of Privilege Vulnerability allows NTLM credential theft."
+        }
+    ],
+    "threat_actors": [
+        {
+            "id": "G0032",
+            "name": "Lazarus Group",
+            "origin": "North Korea",
+            "description": "Lazarus Group is a North Korean state-sponsored cyber threat group."
+        },
+        {
+            "id": "G0087",
+            "name": "APT41",
+            "origin": "China",
+            "description": "APT41 is a threat group that carries out Chinese state-sponsored espionage activity in addition to financially motivated activity."
+        }
+    ],
+    "relationships": [
+        {
+            "source": "G0032",
+            "target": "T1566",
+            "type": "USES"
+        },
+        {
+            "source": "G0087",
+            "target": "T1566",
+            "type": "USES"
+        },
+        {
+            "source": "G0087",
+            "target": "CVE-2021-44228",
+            "type": "EXPLOITS"
+        }
+    ]
+}

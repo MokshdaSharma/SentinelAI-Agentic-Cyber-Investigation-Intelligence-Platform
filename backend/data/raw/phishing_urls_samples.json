@@ -1,0 +1,24 @@
+[
+    {
+        "url": "http://secure-login-hdfcbank-update.com/login",
+        "is_phishing": true,
+        "indicators": [
+            "Suspicious subdomain",
+            "Missing HTTPS",
+            "Typosquatting"
+        ]
+    },
+    {
+        "url": "https://www.hdfcbank.com/",
+        "is_phishing": false,
+        "indicators": []
+    },
+    {
+        "url": "https://amazon-prime-renewal-free.xyz/auth",
+        "is_phishing": true,
+        "indicators": [
+            "Weird TLD (.xyz)",
+            "Urgency keywords (renewal-free)"
+        ]
+    }
+]

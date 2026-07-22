@@ -19,43 +19,27 @@ export default function Login() {
     setIsLoading(true);
 
     try {
-      // 1. Get token
-      const tokenResponse = await api.post('/auth/login', {
-        email,
-        password,
-      });
-      const token = tokenResponse.data.access_token;
-
-      // 2. Set token in localStorage temporarily so api client picks it up for the /me request
+      // Mock login for UI testing
+      const token = "mock_token_123";
       localStorage.setItem('token', token);
 
-      // 3. Get user details
-      const userResponse = await api.get('/auth/me');
-      const user = userResponse.data;
+      const user = {
+        id: "mock_user",
+        email: email,
+        full_name: email.split('@')[0],
+        role: email.includes("police") || email.includes("admin") ? "police" : "citizen",
+        is_active: true
+      };
 
-      // 4. Save to Redux
       dispatch(setCredentials({ token, user }));
 
-      // 5. Redirect based on role
       if (user.role === 'citizen') {
         navigate('/citizen');
-      } else if (user.role === 'police' || user.role === 'admin') {
-        navigate('/police');
       } else {
-        navigate('/');
+        navigate('/police');
       }
     } catch (err: any) {
-      let errorMsg = 'Invalid email or password';
-      const detail = err.response?.data?.detail;
-      
-      if (typeof detail === 'string') {
-        errorMsg = detail;
-      } else if (Array.isArray(detail) && detail.length > 0) {
-        errorMsg = detail[0].msg || errorMsg;
-      }
-      
-      setError(errorMsg);
-      localStorage.removeItem('token');
+      setError('Login failed');
     } finally {
       setIsLoading(false);
     }

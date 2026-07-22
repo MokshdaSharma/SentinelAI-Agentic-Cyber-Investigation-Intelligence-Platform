@@ -1,0 +1,32 @@
+[
+    {
+        "id": "it_act_66c",
+        "title": "Section 66C - IT Act 2000",
+        "category": "Identity Theft",
+        "text": "Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh."
+    },
+    {
+        "id": "it_act_66d",
+        "title": "Section 66D - IT Act 2000",
+        "category": "Cheating by Personation",
+        "text": "Whoever, by means for any communication device or computer resource cheats by personating, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to one lakh rupees."
+    },
+    {
+        "id": "dpdp_2023",
+        "title": "Section 8 - Digital Personal Data Protection Act 2023",
+        "category": "Data Fiduciary Obligations",
+        "text": "A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out the duties provided under this Act, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor."
+    },
+    {
+        "id": "bns_318",
+        "title": "Section 318 - Bharatiya Nyaya Sanhita (BNS)",
+        "category": "Cheating",
+        "text": "Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat."
+    },
+    {
+        "id": "cert_in_advisory_2023_01",
+        "title": "CERT-In Advisory CIAD-2023-01",
+        "category": "Phishing & Malware",
+        "text": "Advisory regarding targeted phishing attacks using SMS/WhatsApp messages. Attackers send malicious APK files posing as banking or KYC updates. Users are advised not to install apps from untrusted sources and to verify messages with official bank channels."
+    }
+]

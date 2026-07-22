@@ -1,0 +1,38 @@
+[
+    {
+        "id": "tx_001",
+        "amount": 15000.0,
+        "type": "TRANSFER",
+        "old_balance": 15500.0,
+        "new_balance": 500.0,
+        "destination_account": "ACC_998877",
+        "time": "02:15 AM",
+        "location": "Nigeria",
+        "is_fraud": true,
+        "notes": "Large transfer in the middle of the night to a foreign account."
+    },
+    {
+        "id": "tx_002",
+        "amount": 45.0,
+        "type": "PAYMENT",
+        "old_balance": 1200.0,
+        "new_balance": 1155.0,
+        "destination_account": "Amazon_IN",
+        "time": "14:30 PM",
+        "location": "India",
+        "is_fraud": false,
+        "notes": "Normal e-commerce transaction."
+    },
+    {
+        "id": "tx_003",
+        "amount": 49999.0,
+        "type": "CASH_OUT",
+        "old_balance": 50000.0,
+        "new_balance": 1.0,
+        "destination_account": "UNKNOWN",
+        "time": "04:12 AM",
+        "location": "Unknown",
+        "is_fraud": true,
+        "notes": "Account completely drained."
+    }
+]

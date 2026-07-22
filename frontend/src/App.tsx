@@ -4,6 +4,7 @@ import Login from './pages/Login';
 import CitizenPortal from './pages/CitizenPortal';
 import PoliceDashboard from './pages/PoliceDashboard';
 import { ProtectedRoute } from './components/ProtectedRoute';
+import { DashboardLayout } from './components/DashboardLayout';
 
 function App() {
   return (
@@ -12,8 +13,8 @@ function App() {
         <Route path="/" element={<Navigate to="/login" replace />} />
         <Route path="/login" element={<Login />} />
         <Route element={<ProtectedRoute />}>
-          <Route path="/citizen" element={<CitizenPortal />} />
-          <Route path="/police" element={<PoliceDashboard />} />
+          <Route path="/citizen" element={<DashboardLayout><CitizenPortal /></DashboardLayout>} />
+          <Route path="/police" element={<DashboardLayout><PoliceDashboard /></DashboardLayout>} />
         </Route>
       </Routes>
     </BrowserRouter>

@@ -55,3 +55,7 @@ htmlcov/
 
 # Docker
 .dockerignore
+
+backend/scripts/generate_fraud_data.py
+backend/scripts/generate_legal_data.py
+backend/scripts/generate_threat_data.py
