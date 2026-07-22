@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+asyncpg
+alembic
+pyjwt
+passlib[bcrypt]
+celery
+redis
+minio
+chromadb
+networkx
+python-multipart
+python-dotenv
